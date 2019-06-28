@@ -24,7 +24,7 @@
 
 There are 2 database migrations type used in this project, the `master` and `tenant` migrations. They're separated in each folder inside `database/migrations`.
 
-1. First, we need to migrate the master database before we able to migrate the tenant database. Run `php artisan migrate:master` to migrate the master database. 
+1. First, we need to migrate the master database before we able to migrate the tenant database. Run `php artisan migrate:master` for migrate the master's database. 
 
 2. Go to your localhost, for example: _http://myproject.local_ and then click the `CREATE TENANT` button in the upper right side. 
 
@@ -34,7 +34,7 @@ There are 2 database migrations type used in this project, the `master` and `ten
 
 5. You will see the `500|Server Error` error's page. That's because you haven't already migrate your tenant's database.
 
-6. Go back to your terminal and run `php artisan migrate:tenant {your_recently_created_tenant_subdomain}`, for example: `php artisan migrate:tenant my_first_tenant`. 
+6. Go back to your terminal and run `php artisan migrate:tenant {your_recently_created_tenant_subdomain}` for migrate the tenant's database, for example: `php artisan migrate:tenant my_first_tenant`. 
 
 6. Repeat the step 4.
 
