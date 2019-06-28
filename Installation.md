@@ -40,4 +40,6 @@ There are 2 database migrations type used in this project, the `master` and `ten
 
 7. If you're success and logged in and got the views `You are logged in!`, congratulations! You successfully completed the installation. From now on you can modify your local project just like you want.
 
-8. Happy Coding!
+8. Happy Coding! 
+
+***
