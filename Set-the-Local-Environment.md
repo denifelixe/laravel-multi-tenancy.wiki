@@ -68,3 +68,6 @@ Notes:
 > Because it's only needed on Apache >=2.4 (Maybe you use the different and older apache version). References: https://stackoverflow.com/questions/21265191/apache-authtype-not-set-500-error
 
 5. Restart your MAMP and you're ready to go. Try to access `http://myproject.local` in your browser.
+
+
+***
