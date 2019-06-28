@@ -7,7 +7,7 @@
 >`APP_NAME=` with the application name you desire.  
 >`APP_ROOT_DOMAIN=` with your localhost domain you set in your vhosts and local DNS, for example: _myproject.local_.
 >
->`DB_CONNECTION=` with your database connection driver. see here for supported driver.  
+>`DB_CONNECTION=` with your database connection driver. see [here](https://github.com/denifelixe/laravel-multi-tenancy) for supported driver.  
 >`DB_HOST=` with your database host, example: `127.0.0.1` for localhost database.  
 >`DB_PORT=` with your database port.  
 >`DB_DATABASE=` with your database name.  
