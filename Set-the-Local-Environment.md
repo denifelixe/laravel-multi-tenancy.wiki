@@ -66,6 +66,10 @@ Notes:
 > >Require all granted
 > >
 > Because it's only needed on Apache >=2.4 (Maybe you use the different and older apache version). References: https://stackoverflow.com/questions/21265191/apache-authtype-not-set-500-error
+>
+> Also dont forget to make sure you have [mod_rewrite](http://httpd.apache.org/docs/current/mod/mod_rewrite.html) enabled.
+> In Linux OS you can run `sudo a2enmod rewrite`.
+> References: https://stackoverflow.com/questions/28242495/laravel-the-requested-url-was-not-found-on-this-server
 
 5. Restart your MAMP and you're ready to go. Try to access `http://myproject.local` in your browser.
 
