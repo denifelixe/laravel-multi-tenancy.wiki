@@ -1,6 +1,6 @@
 # Installation
 
-1. Clone the repository to your empty project folder (the folder must be in apache vhost document root). Go to inside your empty project folder. Open terminal/cmd and pointing to inside your empty project folder and then type `git clone https://github.com/denifelixe/multi-tenancy.git .` in your terminal/cmd.
+1. you can install Laravel Multi-Tenancy by issuing the Composer create-project command in your terminal: `composer create-project denifelixe/laravel-multi-tenancy your-desire-folder`
 
 2. create `.env` file by copying the content from `.env.example`.
 >Fill :  
